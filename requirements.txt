@@ -1,0 +1,15 @@
+jupyter
+ipykernel
+openai
+chromadb
+sentence-transformers
+pypdf
+python-docx
+numpy
+fastapi
+fastmcp
+uvicorn
+pydantic
+pandas
+requests
+python-dotenv

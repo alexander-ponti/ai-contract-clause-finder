@@ -1,0 +1,84 @@
+[
+  {
+    "name": "list_available_contracts",
+    "description": "List all uploaded contract filenames currently indexed in the knowledge base.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "search_contract_clauses",
+    "description": "Search across contract clauses using a free-text semantic query.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "Natural language search query"
+        },
+        "top_k": {
+          "type": "integer",
+          "description": "Number of chunks to return (default 4)",
+          "default": 4
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "name": "find_clause_by_type",
+    "description": "Find clauses by canonical type (payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution), optionally within a specific contract.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "clause_type": {
+          "type": "string",
+          "description": "Clause category or synonym"
+        },
+        "document_name": {
+          "type": "string",
+          "description": "Optional exact filename to filter by"
+        }
+      },
+      "required": [
+        "clause_type"
+      ]
+    }
+  },
+  {
+    "name": "compare_clauses_across_contracts",
+    "description": "Compare a specific contractual clause type side-by-side across all uploaded contracts.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "clause_type": {
+          "type": "string",
+          "description": "Clause category to compare across contracts"
+        }
+      },
+      "required": [
+        "clause_type"
+      ]
+    }
+  },
+  {
+    "name": "summarize_contract_sections",
+    "description": "Retrieve all ordered sections of a specific contract document to generate a structured summary.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "document_name": {
+          "type": "string",
+          "description": "Exact filename of the contract to summarize"
+        }
+      },
+      "required": [
+        "document_name"
+      ]
+    }
+  }
+]

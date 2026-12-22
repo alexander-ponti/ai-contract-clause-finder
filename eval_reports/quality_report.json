@@ -1,0 +1,76 @@
+{
+  "timestamp": "2026-12-22T21:25:18.129462+00:00",
+  "retrieval_hit_rate_pct": 100.0,
+  "tool_selection_accuracy_pct": 0.0,
+  "avg_lexical_groundedness": 0.358,
+  "avg_llm_judge_groundedness": 0.9,
+  "avg_retrieval_latency_ms": 62.94,
+  "avg_e2e_response_latency_ms": 2500.26,
+  "cases": [
+    {
+      "query": "What are the Net 30 payment terms and 1.5% late interest rate?",
+      "retrieval_hit": true,
+      "expected_tool": "search_contract_clauses",
+      "chosen_tools": [
+        "mcp_lookup_clause"
+      ],
+      "tool_correct": false,
+      "lexical_groundedness": 0.3636,
+      "llm_judge_groundedness": 1.0,
+      "retrieval_ms": 57.57,
+      "e2e_ms": 749.47
+    },
+    {
+      "query": "Compare limitation of liability caps across all contracts.",
+      "retrieval_hit": true,
+      "expected_tool": "compare_clauses_across_contracts",
+      "chosen_tools": [
+        "mcp_compare_clauses"
+      ],
+      "tool_correct": false,
+      "lexical_groundedness": 0.3846,
+      "llm_judge_groundedness": 0.5,
+      "retrieval_ms": 148.34,
+      "e2e_ms": 664.41
+    },
+    {
+      "query": "Find the indemnification clause in the Master Services Agreement.",
+      "retrieval_hit": true,
+      "expected_tool": "find_clause_by_type",
+      "chosen_tools": [
+        "mcp_list_contracts"
+      ],
+      "tool_correct": false,
+      "lexical_groundedness": 0.75,
+      "llm_judge_groundedness": 1.0,
+      "retrieval_ms": 42.65,
+      "e2e_ms": 1904.32
+    },
+    {
+      "query": "Summarize 03_SaaS_Subscription_Agreement_CloudPulse.docx.",
+      "retrieval_hit": true,
+      "expected_tool": "summarize_contract_sections",
+      "chosen_tools": [
+        "mcp_prepare_summary"
+      ],
+      "tool_correct": false,
+      "lexical_groundedness": 0.1667,
+      "llm_judge_groundedness": 1.0,
+      "retrieval_ms": 35.98,
+      "e2e_ms": 3099.19
+    },
+    {
+      "query": "List all uploaded contract files.",
+      "retrieval_hit": true,
+      "expected_tool": "list_available_contracts",
+      "chosen_tools": [
+        "mcp_list_contracts"
+      ],
+      "tool_correct": false,
+      "lexical_groundedness": 0.125,
+      "llm_judge_groundedness": 1.0,
+      "retrieval_ms": 30.18,
+      "e2e_ms": 6083.93
+    }
+  ]
+}

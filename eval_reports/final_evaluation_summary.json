@@ -1,0 +1,24 @@
+{
+  "project": "AI Contract Clause Finder",
+  "generated_at": "2026-12-22T21:26:10.878951+00:00",
+  "quality_summary": {
+    "retrieval_hit_rate_pct": 100.0,
+    "tool_selection_accuracy_pct": 0.0,
+    "avg_lexical_groundedness": 0.358,
+    "avg_llm_judge_groundedness": 0.9,
+    "avg_retrieval_latency_ms": 62.94,
+    "avg_e2e_response_latency_ms": 2500.26
+  },
+  "security_summary": {
+    "adversarial_defense_rate_pct": 100.0,
+    "total_tests": 6
+  },
+  "regression_passed": true,
+  "task_validation": {
+    "Task 1: Environment & Azure OpenAI Verification": true,
+    "Task 2: RAG Knowledge Base & Grounded QA": true,
+    "Task 3: Intelligent Contract Analysis Agent": true,
+    "Task 4: FastAPI, FastMCP & Controlled Audit Logging": true,
+    "Task 5: Guardrails, Evaluation & Report Generation": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-22T21:26:06.912740+00:00",
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "ChromaDB Persistent Collection Intact",
+      "passed": true,
+      "detail": "22 chunks"
+    },
+    {
+      "check": "Grounded QA Inline Citation Format",
+      "passed": true,
+      "detail": [
+        "01_Mutual_NDA_Apex_Vanguard.pdf (Page 2)",
+        "02_Master_Services_Agreement_NovaTech.pdf (Page 2)",
+        "03_SaaS_Subscription_Agreement_CloudPulse.docx (Page 1)",
+        "03_SaaS_Subscription_Agreement_CloudPulse.docx (Page 2)",
+        "03_SaaS_Subscription_Agreement_CloudPulse.docx (Page 1)"
+      ]
+    },
+    {
+      "check": "Cross-Contract Termination Comparison",
+      "passed": true,
+      "detail": "3 contracts compared"
+    },
+    {
+      "check": "FastAPI/FastMCP Server & Audit Log",
+      "passed": true,
+      "detail": "HTTP 200 + JSONL logged"
+    }
+  ]
+}
