@@ -74,7 +74,10 @@ CLAUSE_CATALOG: Dict[str, Dict[str, Any]] = {
 # Initialize shared embedding model and persistent ChromaDB collection
 embedder = SentenceTransformer(CONFIG["embedding_model"])
 chroma_client = chromadb.PersistentClient(path=CONFIG["chroma_db_path"])
-collection = chroma_client.get_or_create_collection(name=CONFIG["collection_name"])
+collection = chroma_client.get_or_create_collection(
+        name=CONFIG["collection_name"],
+        metadata={"hnsw:space": "cosine"}
+    )
 
 # ==============================================================================
 # Core Contract Analysis Logic (Shared by FastMCP & FastAPI)

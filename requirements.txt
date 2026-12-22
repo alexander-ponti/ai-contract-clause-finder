@@ -13,3 +13,6 @@ pydantic
 pandas
 requests
 python-dotenv
+langchain-core
+langchain-openai
+langchain-google-genai
